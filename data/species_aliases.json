@@ -1,0 +1,227 @@
+[
+    {
+        "alias": "Brazilian Hickory",
+        "species_id": "8d71ed94-6e51-4324-8c04-444f0a37c074",
+        "confidence": 0.95,
+        "source_hint": "retail_csv",
+        "notes": "Maps to Jatoba"
+    },
+    {
+        "alias": "Myrtle",
+        "species_id": "d4dcef79-38ee-4693-b136-e1aee181f234",
+        "confidence": 0.95,
+        "source_hint": "retail_csv",
+        "notes": "Oregon Myrtle (Umbellularia californica)"
+    },
+    {
+        "alias": "Myrtlewood",
+        "species_id": "d4dcef79-38ee-4693-b136-e1aee181f234",
+        "confidence": 0.95,
+        "source_hint": "retail_csv"
+    },
+    {
+        "alias": "Palm Black",
+        "species_id": "202bf820-a4c7-4e9e-8ff2-978be3fcb4ba",
+        "confidence": 0.95,
+        "source_hint": "retail_csv",
+        "notes": "Black Palm (Borassus flabellifer)"
+    },
+    {
+        "alias": "Black Palm Wood",
+        "species_id": "202bf820-a4c7-4e9e-8ff2-978be3fcb4ba",
+        "confidence": 0.90,
+        "source_hint": "retail_csv"
+    },
+    {
+        "alias": "Poplar Eastern Yellow",
+        "species_id": "9b50c765-a1f0-4238-9842-293a57c3abfd",
+        "confidence": 0.95,
+        "source_hint": "retail_csv",
+        "notes": "Poplar (Liriodendron tulipifera)"
+    },
+    {
+        "alias": "Eastern Yellow Poplar",
+        "species_id": "9b50c765-a1f0-4238-9842-293a57c3abfd",
+        "confidence": 0.95,
+        "source_hint": "retail_csv"
+    },
+    {
+        "alias": "Yellow Poplar",
+        "species_id": "9b50c765-a1f0-4238-9842-293a57c3abfd",
+        "confidence": 0.98,
+        "source_hint": "retail_csv"
+    },
+    {
+        "alias": "Swamp Ash",
+        "species_id": "6ecd1a42-3593-4044-b185-cd63ce2d47c7",
+        "confidence": 0.90,
+        "source_hint": "retail_csv",
+        "notes": "Green Ash (Fraxinus pennsylvanica)"
+    },
+    {
+        "alias": "Ebony Macassar",
+        "species_id": "3d32311c-88c6-4cf0-ae15-b3d2ee624cab",
+        "confidence": 0.98,
+        "source_hint": "retail_csv",
+        "notes": "Macassar Ebony (Diospyros celebica)"
+    },
+    {
+        "alias": "Movingue",
+        "species_id": "29d484e0-6944-47f8-917c-877cc38d4d18",
+        "confidence": 0.98,
+        "source_hint": "retail_csv",
+        "notes": "Movingui (Distemonanthus benthamianus)"
+    },
+    {
+        "alias": "Alaska Yellow Cedar",
+        "species_id": "1b2390f8-4bf0-4792-958e-4255fb893832",
+        "confidence": 0.98,
+        "source_hint": "retail_csv",
+        "notes": "Alaskan Yellow Cedar"
+    },
+    {
+        "alias": "Aromatic Cedar",
+        "species_id": "8f58544b-486d-4025-b773-163962cca1b8",
+        "confidence": 0.95,
+        "source_hint": "retail_csv",
+        "notes": "Aromatic Red Cedar (Juniperus virginiana)"
+    },
+    {
+        "alias": "Eastern Red Cedar",
+        "species_id": "8f58544b-486d-4025-b773-163962cca1b8",
+        "confidence": 0.98,
+        "source_hint": "retail_csv"
+    },
+    {
+        "alias": "Red Cedar",
+        "species_id": "8f58544b-486d-4025-b773-163962cca1b8",
+        "confidence": 0.90,
+        "source_hint": "retail_csv"
+    },
+    {
+        "alias": "Black Limba",
+        "species_id": "8a94e4d1-ad58-4f89-a277-fbacbd827809",
+        "confidence": 0.95,
+        "source_hint": "retail_csv",
+        "notes": "Limba"
+    },
+    {
+        "alias": "White Limba",
+        "species_id": "8a94e4d1-ad58-4f89-a277-fbacbd827809",
+        "confidence": 0.90,
+        "source_hint": "retail_csv"
+    },
+    {
+        "alias": "Cocobolo",
+        "species_id": "cbe73275-26bd-4594-a745-162c9d1d7654",
+        "confidence": 0.98,
+        "source_hint": "retail_csv"
+    },
+    {
+        "alias": "Hawaiian Koa",
+        "species_id": "d085c716-7462-4077-9f78-0b73a9058e1c",
+        "confidence": 0.98,
+        "source_hint": "retail_csv",
+        "notes": "Koa"
+    },
+    {
+        "alias": "Padauk",
+        "species_id": "d4716d06-6d52-43a2-9dcf-bd8c5fdf8918",
+        "confidence": 0.95,
+        "source_hint": "retail_csv",
+        "notes": "African Padauk"
+    },
+    {
+        "alias": "Redwood",
+        "species_id": "b1729ccb-0a00-486d-a899-77b798595ec2",
+        "confidence": 0.95,
+        "source_hint": "retail_csv",
+        "notes": "Coast Redwood"
+    },
+    {
+        "alias": "Rosewood",
+        "species_id": "4afaebf7-87c9-49dc-b2ef-c9c8f1d7a8e5",
+        "confidence": 0.85,
+        "source_hint": "retail_csv",
+        "notes": "Burmese Rosewood (generic mapping)"
+    },
+    {
+        "alias": "Western Cedars",
+        "species_id": "7aaa534b-6989-4105-a771-d1d39c57e18b",
+        "confidence": 0.90,
+        "source_hint": "retail_csv",
+        "notes": "Western Red Cedar"
+    },
+    {
+        "alias": "Western Cedar",
+        "species_id": "7aaa534b-6989-4105-a771-d1d39c57e18b",
+        "confidence": 0.95,
+        "source_hint": "retail_csv"
+    },
+    {
+        "alias": "White Pine",
+        "species_id": "4edabc02-cd05-492e-9288-5eaee37d8683",
+        "confidence": 0.95,
+        "source_hint": "retail_csv",
+        "notes": "Eastern White Pine"
+    },
+    {
+        "alias": "Northern Pine",
+        "species_id": "4edabc02-cd05-492e-9288-5eaee37d8683",
+        "confidence": 0.85,
+        "source_hint": "retail_csv"
+    },
+    {
+        "alias": "Curly Maple",
+        "species_id": "80235905-e438-4637-bc6a-dbb6c07b9267",
+        "confidence": 0.90,
+        "source_hint": "retail_csv",
+        "notes": "Hard Maple (curly is a figure pattern)"
+    },
+    {
+        "alias": "Birdseye Maple",
+        "species_id": "80235905-e438-4637-bc6a-dbb6c07b9267",
+        "confidence": 0.90,
+        "source_hint": "retail_csv"
+    },
+    {
+        "alias": "Ambrosia Maple",
+        "species_id": "80235905-e438-4637-bc6a-dbb6c07b9267",
+        "confidence": 0.85,
+        "source_hint": "retail_csv"
+    },
+    {
+        "alias": "Spalted Maple",
+        "species_id": "80235905-e438-4637-bc6a-dbb6c07b9267",
+        "confidence": 0.85,
+        "source_hint": "retail_csv"
+    },
+    {
+        "alias": "Zebrano",
+        "species_id": "d57b63b7-552c-4dda-ba01-a03f0e5da90d",
+        "confidence": 0.98,
+        "source_hint": "retail_csv",
+        "notes": "Zebrawood"
+    },
+    {
+        "alias": "Tigerwood",
+        "species_id": "e5244fb8-4dc9-404e-87e4-b855dfcf1858",
+        "confidence": 0.95,
+        "source_hint": "retail_csv",
+        "notes": "Goncalo Alves"
+    },
+    {
+        "alias": "Nogal",
+        "species_id": "492f7893-165c-4dcb-988f-14c564f64a22",
+        "confidence": 0.90,
+        "source_hint": "retail_csv",
+        "notes": "Peruvian Walnut (Nogal is Spanish for walnut)"
+    },
+    {
+        "alias": "Shedua",
+        "species_id": "80d7369e-7770-4eaf-a9d1-4b4c330f7712",
+        "confidence": 0.90,
+        "source_hint": "retail_csv",
+        "notes": "African Walnut / Ovangkol"
+    }
+]

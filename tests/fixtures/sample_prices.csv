@@ -1,0 +1,8 @@
+Source,Species (from Source),Species,Thickness,Grade,Price,Created
+Test Lumber Co,Red Oak,Red Oak,4/4,FAS,$12.50,2024-01-15
+Test Lumber Co,White Oak,White Oak,8/4,Select,$15.00,2024-01-15
+Test Lumber Co,Black Walnut,Black Walnut,4/4,FAS,$18.00,2024-01-16
+Test Lumber Co,Cherry,Cherry,4/4,#1 Common,$8.50,2024-01-16
+Another Seller,Hard Maple,Hard Maple,4/4,FAS,$11.00,2024-01-17
+Another Seller,Soft Maple,Soft Maple,4/4,FAS,$7.50,2024-01-17
+Another Seller,Unknown Species,Unknown Species,4/4,FAS,$5.00,2024-01-17
